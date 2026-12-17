@@ -35,7 +35,7 @@ I enjoy solving complex engineering problems, developing reusable components, an
 ### 🤝 Connect With Me
 
 - GitHub: https://github.com/rajkumarshaw96
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/rajkumarshaw96/
 
 ---
 ⭐ Always learning, building, and exploring new technologies.
